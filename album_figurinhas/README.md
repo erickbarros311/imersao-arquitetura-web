@@ -72,6 +72,13 @@ Depois, acesse: [http://localhost:5500](http://localhost:5500)
 #### Opção B: VS Code Live Server
 Se estiver utilizando o VS Code, basta instalar a extensão **Live Server**, abrir a pasta `frontend` e clicar no botão **"Go Live"** no canto inferior direito.
 
+#### Opção C: Usando Live Server do NPM (Linha de Comando)
+Caso prefira rodar um servidor de desenvolvimento que recarrega a página automaticamente via terminal, execute na raiz da pasta `frontend`:
+```bash
+npx live-server --port=5500 --no-browser
+```
+Depois, acesse: [http://localhost:5500](http://localhost:5500)
+
 > ℹ️ **Nota:** Executando apenas o frontend, os slots das figurinhas exibirão o número e o nome da personalidade técnica, mas as fotos não serão exibidas até que a API backend seja iniciada.
 
 ---
@@ -106,9 +113,9 @@ Com o ambiente virtual ativado, inicie o servidor usando o `uvicorn`:
 ```bash
 uvicorn main:app --reload --port 8000
 ```
-O servidor estará ativo em [http://localhost:8000](http://localhost:8000). A rota principal da API é:
-*   **GET** `http://localhost:8000/figurinhas` — Retorna a lista de figurinhas cadastradas.
-*   **GET** `http://localhost:8000/imgs/{nome_da_imagem}` — Acesso direto aos arquivos de imagem.
+O servidor estará ativo em [http://localhost:8000](http://localhost:8000). As rotas principais da API são:
+*   **GET** `http://localhost:8000/figurinhas` — Retorna a lista de figurinhas cadastradas e seus metadados.
+*   **GET** `http://localhost:8000/figurinhas/{id}/imagem` — Retorna de forma dinâmica a imagem correspondente ao ID da figurinha.
 
 Com o backend ativo na porta `8000` e o frontend sendo executado, as figurinhas correspondentes serão carregadas automaticamente no álbum!
 
@@ -147,5 +154,5 @@ O álbum possui 30 figurinhas distribuídas tematicamente em categorias:
 ---
 
 <p align="center">
-  <strong>Desenvolvido para fins didáticos • Imersão Alura</strong>
+  <strong>Desenvolvido para fins didáticos • Imersão Alura • Erick B. Nascimento</strong>
 </p>
