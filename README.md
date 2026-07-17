@@ -147,5 +147,5 @@ O álbum possui 30 figurinhas distribuídas tematicamente em categorias:
 ---
 
 <p align="center">
-  <strong>Desenvolvido para fins didáticos • Imersão Alura</strong>
+  <strong>Desenvolvido para fins didáticos • Imersão Alura • Erick B. Nascimento</strong>
 </p>
